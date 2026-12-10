@@ -1,0 +1,28 @@
+{
+	"schemaVersion": 1,
+	"id": "wings",
+	"version": "${version}",
+	"name": "Wings",
+	"description": "Gratis vleugels-menu (druk op K). Spelers met de mod zien elkaars vleugels als de server de mod ook heeft.",
+	"authors": [
+		"neojanl"
+	],
+	"contact": {},
+	"license": "CC0-1.0",
+	"icon": "assets/wings/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.neojanl.wings.Wings"
+		],
+		"client": [
+			"com.neojanl.wings.client.WingsClient"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.19.0",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
