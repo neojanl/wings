@@ -5,7 +5,7 @@ jobs:
     runs-on: ubuntu-24.04
     defaults:
       run:
-        working-directory: "movewings"
+        working-directory: "dragwings"
     steps:
       - uses: actions/checkout@v6
       - uses: actions/setup-java@v5
@@ -17,4 +17,4 @@ jobs:
       - uses: actions/upload-artifact@v7
         with:
           name: Artifacts
-          path: "movewings/build/libs/"
+          path: "dragwings/build/libs/"
